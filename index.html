@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>محلل درجات الطلاب المتعثرين</title>
+
+    <!-- ربط ملف CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ربط ملف JavaScript -->
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>محلل درجات الطلاب المتعثرين</h1>
+
+        <p class="subtitle">
+            نظام إضافة الطلاب وتحليل درجات الرأفة
+        </p>
+
+        <!-- Form إدخال البيانات -->
+        <div class="form-box">
+
+            <h3>إضافة طالب جديد</h3>
+
+            <form id="studentForm">
+
+                <label for="studentId">رقم الطالب (ID)</label>
+                <input type="number" id="studentId"
+                    placeholder="أدخل رقم الطالب" required>
+
+                <label for="average">متوسط الدرجات (Average)</label>
+                <input type="number" id="average"
+                    placeholder="أدخل متوسط الدرجات"
+                    min="0" max="100" step="any" required>
+
+                <button type="submit">إضافة الطالب</button>
+
+            </form>
+
+            <p id="message"></p>
+
+        </div>
+
+        <!-- جدول جميع الطلاب -->
+        <div class="table-box">
+
+            <h3>قائمة الطلاب</h3>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>رقم الطالب</th>
+                        <th>متوسط الدرجات</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentsTable">
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <!-- نتائج الطلاب المتعثرين -->
+        <div class="table-box">
+
+            <h3>تقرير الطلاب المتعثرين</h3>
+
+            <p class="info">
+                الطلاب الذين تتراوح متوسطاتهم من 40 إلى 49
+            </p>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>رقم الطالب</th>
+                        <th>المتوسط الأصلي</th>
+                        <th>بعد درجات الرأفة</th>
+                    </tr>
+                </thead>
+
+                <tbody id="strugglingTable">
+                </tbody>
+
+            </table>
+
+            <div class="summary">
+
+                <p>
+                    عدد الطلاب المتعثرين:
+                    <strong id="studentCount">0</strong>
+                </p>
+
+                <p>
+                    مجموع الدرجات بعد الرأفة:
+                    <strong id="totalGrades">0</strong>
+                </p>
+
+                <p>
+                    متوسط الدرجات بعد الرأفة:
+                    <strong id="finalAverage">0</strong>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,157 @@
+
+/* تنسيق الصفحة */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px 15px;
+    background-color: #f3e9dc;
+    color: #503524;
+}
+
+/* الحاوية الرئيسية */
+.container {
+    max-width: 850px;
+    margin: auto;
+    background-color: #fffaf3;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(78, 52, 35, 0.15);
+}
+
+/* العنوان الرئيسي */
+h1 {
+    text-align: center;
+    color: #5c3825;
+    font-size: 27px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #8b6b53;
+    margin-bottom: 30px;
+}
+
+/* صناديق المحتوى */
+.form-box,
+.table-box {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    border: 1px solid #dfc8ad;
+}
+
+/* العناوين الفرعية */
+h3 {
+    color: #795139;
+    margin-top: 0;
+}
+
+/* حقول الإدخال */
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    box-sizing: border-box;
+    border: 1px solid #cbb39a;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #795139;
+}
+
+/* الأزرار */
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #795139;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #4e3021;
+}
+
+/* الجداول */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    text-align: center;
+}
+
+th {
+    background-color: #795139;
+    color: white;
+    padding: 13px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #dfc8ad;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f3e9dc;
+}
+
+/* وصف التقرير */
+.info {
+    color: #8b6b53;
+    font-size: 14px;
+}
+
+/* ملخص النتائج */
+.summary {
+    background-color: #eee1d1;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 8px;
+    border-right: 4px solid #795139;
+}
+
+.summary p {
+    margin: 10px 0;
+}
+
+/* رسائل التنبيه */
+#message {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* تنسيق الشاشات الصغيرة */
+@media (max-width: 600px) {
+
+    .container {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 21px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px 4px;
+    }
+}
